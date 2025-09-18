@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graphutils"
+version = "0.1.0"
+description = "Cross-backend graph analysis utilities"
+readme = "README.md"
+authors = [{name="Giulio Iannelli", email="giulioiannelli.w@gmail.com"}]
+license = {text="MIT"}
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+nx = ["networkx>=3.3"]
+ig = ["python-igraph>=0.11.5"]
+# graph-tool via conda only -> handled in environment.yml
